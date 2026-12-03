@@ -1,0 +1,17 @@
+{
+  "name": "VIEMU.NET - Mu Online Season 1",
+  "short_name": "VIEMU",
+  "description": "VieMU — Mu Online Season 1 tại VIEMU.NET. Server Việt ổn định, đăng ký và tải client nhanh.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0805",
+  "theme_color": "#d97706",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
