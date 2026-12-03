@@ -2,8 +2,8 @@ import fs from "fs";
 import path from "path";
 import type { NextConfig } from "next";
 
-/** Fallback VieMU API — ưu tiên .env.local / Vercel env nếu có */
-const DEFAULT_BACKEND_API_URL = "http://103.140.249.195:55777";
+/** Không hardcode IP/port. Production: set BACKEND_API_URL trong .env.local hoặc Vercel */
+const DEFAULT_BACKEND_API_URL = "";
 
 /**
  * Đọc BACKEND_API_URL trực tiếp từ file .env* trong project.
