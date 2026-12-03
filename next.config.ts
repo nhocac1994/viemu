@@ -60,6 +60,8 @@ process.env.BACKEND_API_URL = resolvedBackendUrl;
 delete process.env.NEXT_PUBLIC_BACKEND_API_URL;
 
 const nextConfig: NextConfig = {
+  // Tránh bundling native driver SQL trên Vercel (dễ treo / lỗi build)
+  serverExternalPackages: ['mssql', 'mysql2', 'tedious', 'better-sqlite3'],
   images: {
     /** Cho phép ảnh trong public/ kèm ?v=... (cache bust). Không khai báo search → mọi query đều hợp lệ. */
     localPatterns: [{ pathname: '/**' }],

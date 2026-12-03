@@ -11,12 +11,12 @@ import { getSiteConfig } from '@/lib/config';
 const config = getSiteConfig();
 
 export const metadata: Metadata = {
-  title: `MU Việt Nam SS1 | MU Online - ${config.nameGame}`,
+  title: `${config.websiteName} | ${config.gameTitle}`,
   description: config.metaDescription,
   keywords: config.metaKeywords,
-  authors: [{ name: `${config.nameGame} Team` }],
-  creator: config.nameGame,
-  publisher: config.nameGame,
+  authors: [{ name: `${config.websiteName} Team` }],
+  creator: config.websiteName,
+  publisher: config.websiteName,
   formatDetection: {
     email: false,
     address: false,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.json',
   openGraph: {
-    title: `MU Việt Nam SS1 | MU Online - ${config.nameGame}`,
+    title: `${config.websiteName} | ${config.gameTitle}`,
     description: config.metaDescription,
     url: config.websiteUrl,
     siteName: config.websiteName,

@@ -4,14 +4,17 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
-    "build:static": "NEXT_TELEMETRY_DISABLED=1 next build",
+    "build": "next build --webpack",
+    "build:static": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "build:analyze": "ANALYZE=true next build",
-    "build:production": "NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 next build",
-    "clean": "rm -rf .next && rm -rf node_modules/.cache && rm -rf out",
-    "build:clean": "npm run clean && npm run build:static"
+    "build:analyze": "ANALYZE=true next build --webpack",
+    "build:production": "next build --webpack",
+    "clean": "node -e \"require('fs').rmSync('.next',{recursive:true,force:true})\"",
+    "build:clean": "npm run clean && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "dependencies": {
     "@types/axios": "^0.9.36",
