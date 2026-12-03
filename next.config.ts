@@ -88,7 +88,7 @@ const nextConfig: NextConfig = {
       },
       {
         // Logo & ảnh public — không cache lâu để đổi file không bị ảnh cũ
-        source: '/NAME.PNG',
+        source: '/favicon.svg',
         headers: [
           {
             key: 'Cache-Control',
@@ -97,7 +97,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/MUHANOI1.PNG',
+        source: '/MUHANOI1.JPEG',
         headers: [
           {
             key: 'Cache-Control',

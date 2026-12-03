@@ -19,7 +19,7 @@
   --we-layout-max: 1040px;
   --we-layout-gutter: 10px;
   --we-content-max: 1000px;
-  /* Banner theo tỷ lệ MUHANOI1.PNG 3280×1844 */
+  /* Banner theo tỷ lệ MUHANOI1.JPEG */
   --we-home-banner-ratio: 3280 / 1844;
   --we-home-banner-max-w: var(--we-layout-max);
   --we-home-main-gap: 10px;
@@ -129,7 +129,7 @@
   );
 }
 
-/* Logo NAME.PNG — absolute, nằm trên ảnh banner */
+/* Logo — absolute, nằm trên ảnh banner */
 .we-home-hero-logo-wrap {
   position: absolute;
   top: var(--we-home-logo-top);

@@ -34,15 +34,15 @@ export const metadata: Metadata = {
     siteName: config.websiteName,
     images: [
       {
-        url: '/MUHANOI1.PNG',
+        url: '/MUHANOI1.JPEG',
         width: 3280,
         height: 1844,
         alt: `${config.nameGame} - ${config.gameTitle} - Hệ thống PvP và chiến đấu`,
       },
       {
-        url: '/NAME.PNG',
-        width: 1200,
-        height: 630,
+        url: '/web-app-manifest-512x512.png',
+        width: 512,
+        height: 512,
         alt: `${config.nameGame} - ${config.gameTitle} - Logo chính thức`,
       },
     ],
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `MU Việt Nam SS1 | MU Online - ${config.nameGame}`,
     description: config.metaDescription,
-    images: ['/MUHANOI1.PNG', '/NAME.PNG'],
+    images: ['/MUHANOI1.JPEG', '/web-app-manifest-512x512.png'],
   },
   robots: {
     index: true,
@@ -69,6 +69,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
       { url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
     ],
     apple: [
@@ -77,7 +78,7 @@ export const metadata: Metadata = {
     shortcut: '/favicon.ico'
   },
   appleWebApp: {
-    title: 'MU',
+    title: 'VIEMU',
     statusBarStyle: 'default',
     capable: true,
   },
@@ -101,13 +102,14 @@ export default function RootLayout({
     <html lang="vi">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="icon" type="image/png" sizes="192x192" href="/web-app-manifest-192x192.png" />
         <link rel="icon" type="image/png" sizes="512x512" href="/web-app-manifest-512x512.png" />
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#cc0000" />
-        <meta name="msapplication-TileColor" content="#cc0000" />
+        <meta name="theme-color" content="#d97706" />
+        <meta name="msapplication-TileColor" content="#d97706" />
         <meta name="msapplication-TileImage" content="/apple-touch-icon.png" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />

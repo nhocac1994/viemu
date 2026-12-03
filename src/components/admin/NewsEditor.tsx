@@ -34,7 +34,7 @@ Giới hạn: **2 ACC / 1 PC**
 - ⭐ **EXP:** 100%
 - 💎 **DROP:** 5%
 
-![Ảnh minh họa](/MUHANOI1.PNG)
+![Ảnh minh họa](/MUHANOI1.JPEG)
 
 ## PK / PvP
 

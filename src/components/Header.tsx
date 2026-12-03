@@ -94,7 +94,7 @@ export default function Header() {
           <Link href="/" className="we-nav-brand" onClick={() => setMenuOpen(false)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/favicon-96x96.png"
+              src="/favicon.svg"
               alt=""
               className="we-nav-logo"
               width={36}

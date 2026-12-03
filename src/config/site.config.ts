@@ -62,8 +62,8 @@ export const siteConfig = {
   ],
   
   // Images
-  logoImage: "/NAME.PNG",
-  bannerImage: "/MUHANOI1.PNG",
+  logoImage: "/favicon.svg",
+  bannerImage: "/MUHANOI1.JPEG",
   favicon: "/favicon.ico",
   
   // Colors theme
