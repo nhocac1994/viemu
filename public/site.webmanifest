@@ -1,12 +1,12 @@
 {
-  "name": "MUVIETNAM2005.COM - Mu Online Season 1.0",
-  "short_name": "MU",
-  "description": "MU Việt Nam, MU Online, MU SS1, MU Hà Nội SS1. Server Mu mới ra, đông người chơi tại MUVIETNAM2005.COM.",
+  "name": "VIEMU.NET - Mu Online Season 1",
+  "short_name": "VIEMU",
+  "description": "VieMU — Mu Online Season 1 tại VIEMU.NET. Server Việt ổn định, đăng ký và tải client nhanh.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#cc0000",
+  "background_color": "#0a0805",
+  "theme_color": "#d97706",
   "orientation": "portrait-primary",
   "icons": [
     {
